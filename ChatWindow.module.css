@@ -1,0 +1,98 @@
+/* src/components/Chat/ChatWindow.module.css */
+
+.window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-bg);
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.headerIcon {
+  color: var(--color-accent);
+}
+
+/* ── Message list ────────────────────────────────────────────────────────── */
+.messageList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ── Welcome / empty state ───────────────────────────────────────────────── */
+.welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 24px;
+  gap: 12px;
+  flex: 1;
+}
+
+.welcomeIcon {
+  color: var(--color-accent);
+  opacity: 0.8;
+}
+
+.welcome h2 {
+  font-size: 20px;
+  color: var(--color-text);
+}
+
+.welcome p {
+  color: var(--color-text-muted);
+  max-width: 480px;
+  font-size: 14px;
+}
+
+.suggestionList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.suggestion {
+  padding: 8px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-accent);
+  font-size: 13px;
+  cursor: default;
+  transition: background 0.15s;
+}
+
+.suggestion:hover {
+  background: var(--color-surface-2);
+}
+
+/* ── Error banner ────────────────────────────────────────────────────────── */
+.errorBanner {
+  margin: 8px 20px;
+  padding: 10px 14px;
+  background: rgba(248, 81, 73, 0.1);
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-md);
+  color: var(--color-danger);
+  font-size: 13px;
+}

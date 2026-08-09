@@ -1,0 +1,15 @@
+/* src/App.module.css */
+
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;        /* prevent flex overflow */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
